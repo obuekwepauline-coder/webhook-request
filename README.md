@@ -1,16 +1,20 @@
-# Webhook to custom request
+# Pass information between business systems
 
-**Platform:** Zapier
+## The business problem
 
-Receives data through a webhook and makes a custom web request.
+Staff often re-enter the same information in a second system.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to pass information from one system to another without retyping.
 
-1. Catch Hook receives the data.
-2. Custom Request calls another service.
+## What happens
 
-**Tools:** Webhooks by Zapier
+1. Information arrives from one system.
+2. It is sent on to another.
 
-**Note:** Toggle was off when captured.
+![How it is built](screenshot.png)
+
+**Built with:** Zapier
+
+**Status:** A basic building block.
